@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tipay</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <script>
+    // Navbar toggle
+    function toggleMenu() {
+      document.getElementById("mobileMenu").classList.toggle("hidden");
+    }
+  </script>
+  <style>
+    /* Animation */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fadeInUp {
+      animation: fadeInUp 1s ease-in-out forwards;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50" style="font-family: 'Hind Siliguri', sans-serif;">
+
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-r from-red-500 to-red-200 text-white min-h-screen flex items-center">
+
+    <!-- Navbar (overlay, container width only) -->
+    <header class="absolute top-0 left-0 right-0 z-50">
+      <div class="max-w-7xl mx-auto bg-white shadow rounded-b-lg px-4 py-3 flex justify-between items-center">
+        <!-- Logo -->
+        <a href="#" class="flex items-center space-x-2">
+          <img src="images/logo.svg" alt="Logo" class="h-10">
+        </a>
+
+        <!-- Desktop Links -->
+        <nav class="hidden md:flex space-x-6 font-medium text-gray-700">
+          <a href="#" class="hover:text-red-500">কাস্টমার</a>
+          <a href="#" class="hover:text-red-500">বিজনেস</a>
+          <a href="#" class="hover:text-red-500">আমাদের পরিচিতি</a>
+          <a href="#" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button onclick="toggleMenu()" class="md:hidden text-gray-700 focus:outline-none">
+          ☰
+        </button>
+
+        <!-- Button (desktop only) -->
+        <a href="#"
+          class="hidden md:inline-block bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition">
+          খবরত অ্যাপ
+        </a>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="md:hidden hidden bg-white shadow px-4 py-3">
+        <nav class="flex flex-col space-y-3 font-medium text-gray-700">
+          <a href="#" class="hover:text-red-500">কাস্টমার</a>
+          <a href="#" class="hover:text-red-500">বিজনেস</a>
+          <a href="#" class="hover:text-red-500">আমাদের পরিচিতি</a>
+          <a href="#" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
+          <a href="#" class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition text-center">
+            খবরত অ্যাপ
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Banner Content -->
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center pt-32">
+
+      <!-- Text -->
+      <div class="text-center md:text-left">
+        <h1 class="text-3xl md:text-5xl font-bold mb-6">
+          অনলাইনে পেমেন্ট হয় সহজ ও নিরাপদ।
+        </h1>
+        <p class="text-lg mb-6 leading-relaxed font-medium text-gray-200">
+          বাংলাদেশের সবচেয়ে বড় পেমেন্ট গেটওয়ে অ্যাগ্রিগেটরের সাথে আপনার ব্যবসায়কে রূপান্তর করুন। দ্রুত এক্টিভেশন, সহজ
+          ইন্টিগ্রেশন এবং ৩০+ পেমেন্ট প্ল্যানের সুবিধা নিন।
+        </p>
+        <a href="#"
+          class="bg-white text-red-600 px-6 py-3 rounded-xl font-semibold shadow hover:scale-105 transform transition inline-block">
+          অ্যাপ ডাউনলোড করুন
+        </a>
+      </div>
+
+      <!-- Image -->
+      <div class="flex justify-center relative">
+        <img src="images/banner_content.png" alt="App Screenshot"
+          class="w-56 sm:w-64 md:w-80 drop-shadow-2xl rounded-xl animate-float">
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Section -->
+  <section class="max-w-7xl mx-auto px-4 py-16">
+    <h2 class="text-2xl md:text-4xl font-bold text-center mb-12">আমাদের সেবা ও ফিচারসমূহ</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div
+        class="bg-white rounded-xl shadow-lg p-8 text-center transform transition hover:scale-105 hover:shadow-red-300"
+        data-aos="fade-up" data-aos-delay="100">
+        <div class="text-red-500 text-6xl mb-4">⚡</div>
+        <h3 class="text-xl font-semibold mb-3">দ্রুত অ্যাক্টিভেশন</h3>
+        <p class="text-gray-600">অল্প ডকুমেন্টেই অনলাইনে সহজে এক্টিভেশন প্রক্রিয়া সম্পন্ন করুন।</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="bg-white rounded-xl shadow-lg p-8 text-center transform transition hover:scale-105 hover:shadow-red-300"
+        data-aos="fade-up" data-aos-delay="200">
+        <div class="text-red-500 text-6xl mb-4">🔗</div>
+        <h3 class="text-xl font-semibold mb-3">সহজ ইন্টিগ্রেশন সিস্টেম</h3>
+        <p class="text-gray-600">জনপ্রিয় প্ল্যাটফর্ম ও ভাষার জন্য সহজ ইন্টিগ্রেশন সাপোর্ট।</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div
+        class="bg-white rounded-xl shadow-lg p-8 text-center transform transition hover:scale-105 hover:shadow-red-300"
+        data-aos="fade-up" data-aos-delay="300">
+        <div class="text-red-500 text-6xl mb-4">💳</div>
+        <h3 class="text-xl font-semibold mb-3">৩০+ পেমেন্ট প্ল্যান</h3>
+        <p class="text-gray-600">ক্রেডিট/ডেবিট কার্ডসহ ৩০+ EMI সুবিধা ভোগ করুন।</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div
+        class="bg-white rounded-xl shadow-lg p-8 text-center transform transition hover:scale-105 hover:shadow-red-300"
+        data-aos="fade-up" data-aos-delay="400">
+        <div class="text-red-500 text-6xl mb-4">🎉</div>
+        <h3 class="text-xl font-semibold mb-3">ক্যাম্পেইন ম্যানেজমেন্ট</h3>
+        <p class="text-gray-600">সহজে অফার চালান বা ব্র্যান্ড ক্যাম্পেইনে অংশ নিন।</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div
+        class="bg-white rounded-xl shadow-lg p-8 text-center transform transition hover:scale-105 hover:shadow-red-300"
+        data-aos="fade-up" data-aos-delay="500">
+        <div class="text-red-500 text-6xl mb-4">🌍</div>
+        <h3 class="text-xl font-semibold mb-3">গো গ্লোবাল</h3>
+        <p class="text-gray-600">আন্তর্জাতিক গ্রাহকদের জন্য লোকাল কারেন্সিতে পেমেন্ট নিন।</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div
+        class="bg-white rounded-xl shadow-lg p-8 text-center transform transition hover:scale-105 hover:shadow-red-300"
+        data-aos="fade-up" data-aos-delay="600">
+        <div class="text-red-500 text-6xl mb-4">📊</div>
+        <h3 class="text-xl font-semibold mb-3">ড্যাশবোর্ড রিপোর্টিং</h3>
+        <p class="text-gray-600">রিয়েল টাইম ড্যাশবোর্ড থেকে গুরুত্বপূর্ণ ব্যবসায়িক ইনসাইট পান।</p>
+      </div>
+
+    </div>
+  </section>
+<!-- Features Banner Section -->
+<section class="bg-gray-50 py-16" data-aos="fade-up">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+
+    <!-- Left Side (Big Image + Overlapping Small Image) -->
+    <div class="relative flex justify-center" data-aos="fade-right">
+      <!-- Big Image -->
+      <img src="images/dashboard.png" alt="Features Big"
+        class="w-full max-w-sm sm:max-w-md md:max-w-lg drop-shadow-xl rounded-xl">
+
+      <!-- Small Floating Image (Overlapping Half Up) -->
+      <img src="images/banner_content2.png" alt="Features Small"
+        class="w-28 sm:w-40 md:w-56 absolute -top-8 sm:-top-12 left-1/2 -translate-x-1/2 animate-flyup drop-shadow-2xl rounded-xl">
+    </div>
+
+    <!-- Right Side (Content) -->
+    <div data-aos="fade-left">
+      <h2 class="text-xl sm:text-2xl md:text-4xl font-bold text-gray-800 mb-6 leading-snug">
+        ২,০০,০০০+ সক্রিয় কাস্টমার বেইস ব্যবহার করুন <br />
+        এবং প্রতিবার কার্ড ডিটেইলস দেওয়ার ঝামেলা থেকে মুক্ত থাকুন।
+      </h2>
+
+      <ul class="space-y-4 sm:space-y-5 text-base sm:text-lg text-gray-700 font-medium">
+        <li data-aos="fade-up" data-aos-delay="100">
+          <span class="font-bold text-red-600">০১.</span> <b>উন্নত কনভার্শন</b> – আগের যেকোনো সময়ের তুলনায় ভালো
+          কনভার্শন।
+        </li>
+        <li data-aos="fade-up" data-aos-delay="200">
+          <span class="font-bold text-red-600">০২.</span> <b>ব্র্যান্ড কাস্টমাইজেশন</b> – কাস্টম থিম দিয়ে আপনার
+          ব্র্যান্ডকে প্রকাশ করুন।
+        </li>
+        <li data-aos="fade-up" data-aos-delay="300">
+          <span class="font-bold text-red-600">০৩.</span> <b>সহজ ইন্টিগ্রেশন</b> – সহজ ইন্টিগ্রেশন, কম কোডিং প্রয়োজন।
+        </li>
+        <li data-aos="fade-up" data-aos-delay="400">
+          <span class="font-bold text-red-600">০৪.</span> <b>সেভ কার্ড সুবিধা</b> – একাধিক ব্যবসার জন্য সেভ করা কার্ড
+          ব্যবহার।
+        </li>
+        <li data-aos="fade-up" data-aos-delay="500">
+          <span class="font-bold text-red-600">০৫.</span> <b>ব্যক্তিগত অভিজ্ঞতা</b> – প্রতিটি ইউজারের জন্য আলাদা
+          পেমেন্ট অভিজ্ঞতা।
+        </li>
+        <li data-aos="fade-up" data-aos-delay="600">
+          <span class="font-bold text-red-600">০৬.</span> <b>নিরাপদ অ্যাক্সেস</b> – সেভ কার্ডের জন্য নিরাপদ OTP
+          অ্যাক্সেস।
+        </li>
+        <li data-aos="fade-up" data-aos-delay="700">
+          <span class="font-bold text-red-600">০৭.</span> <b>দ্বিভাষিক সাপোর্ট</b> – বাংলা ও ইংরেজি উভয় ভাষায় সাপোর্ট।
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- FlyUp Animation -->
+  <style>
+    @keyframes flyup {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    .animate-flyup {
+      animation: flyup 4s ease-in-out infinite;
+    }
+  </style>
+</section>
+
+
+  <!-- Back to Top Button -->
+  <button id="backToTop"
+    class="fixed bottom-8 right-8 bg-red-600 text-white p-3 rounded-full shadow-lg hover:bg-red-700 transition hidden z-50">
+    ↑
+  </button>
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">
+        বাংলাদেশে জনপ্রিয় Payment Gateway ও Mobile Banking
+      </h2>
+
+      <!-- Box Grid -->
+      <div id="boxGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+        <!-- SSLCOMMERZ -->
+        <div
+          class="border-2 border-red-500 rounded-xl p-6 bg-white shadow hover:shadow-xl hover:scale-105 transition duration-300 opacity-0">
+          <img src="images/ssl.png" alt="SSLCOMMERZ" class="h-16 mx-auto mb-4">
+          <h3 class="text-xl font-bold text-center text-gray-800">SSLCOMMERZ</h3>
+          <p class="text-center text-gray-600">Payment Gateway</p>
+        </div>
+
+        <!-- ShurjoPay -->
+        <div
+          class="border-2 border-red-500 rounded-xl p-6 bg-white shadow hover:shadow-xl hover:scale-105 transition duration-300 opacity-0">
+          <img src="images/shurjoPay.png" alt="ShurjoPay" class="h-16 mx-auto mb-4">
+          <h3 class="text-xl font-bold text-center text-gray-800">ShurjoPay</h3>
+          <p class="text-center text-gray-600">Payment Gateway</p>
+        </div>
+
+        <!-- AamarPay -->
+        <div
+          class="border-2 border-red-500 rounded-xl p-6 bg-white shadow hover:shadow-xl hover:scale-105 transition duration-300 opacity-0">
+          <img src="images/aamarpay_logo.png" alt="AamarPay" class="h-16 mx-auto mb-4">
+          <h3 class="text-xl font-bold text-center text-gray-800">AamarPay</h3>
+          <p class="text-center text-gray-600">Payment Gateway</p>
+        </div>
+
+        <!-- bKash -->
+        <div
+          class="border-2 border-red-500 rounded-xl p-6 bg-white shadow hover:shadow-xl hover:scale-105 transition duration-300 opacity-0">
+          <img src="images/bkash.png" alt="bKash" class="h-16 mx-auto mb-4">
+          <h3 class="text-xl font-bold text-center text-gray-800">bKash</h3>
+          <p class="text-center text-gray-600">Mobile Banking</p>
+        </div>
+
+        <!-- Nagad -->
+        <div
+          class="border-2 border-red-500 rounded-xl p-6 bg-white shadow hover:shadow-xl hover:scale-105 transition duration-300 opacity-0">
+          <img src="images/nagad.png" alt="Nagad" class="h-16 mx-auto mb-4">
+          <h3 class="text-xl font-bold text-center text-gray-800">Nagad</h3>
+          <p class="text-center text-gray-600">Mobile Banking</p>
+        </div>
+
+        <!-- Rocket -->
+        <div
+          class="border-2 border-red-500 rounded-xl p-6 bg-white shadow hover:shadow-xl hover:scale-105 transition duration-300 opacity-0">
+          <img src="images/roket.png" alt="Rocket" class="h-16 mx-auto mb-4">
+          <h3 class="text-xl font-bold text-center text-gray-800">Rocket</h3>
+          <p class="text-center text-gray-600">Mobile Banking</p>
+        </div>
+
+        <!-- Upay -->
+        <div
+          class="border-2 border-red-500 rounded-xl p-6 bg-white shadow hover:shadow-xl hover:scale-105 transition duration-300 opacity-0">
+          <img src="images/upay-logo-2024.png" alt="Upay" class="h-16 mx-auto mb-4">
+          <h3 class="text-xl font-bold text-center text-gray-800">Upay</h3>
+          <p class="text-center text-gray-600">Mobile Banking</p>
+        </div>
+
+        <!-- Visa -->
+        <div
+          class="border-2 border-red-500 rounded-xl p-6 bg-white shadow hover:shadow-xl hover:scale-105 transition duration-300 opacity-0">
+          <img src="images/visa.svg" alt="Visa" class="h-16 mx-auto mb-4">
+          <h3 class="text-xl font-bold text-center text-gray-800">Visa</h3>
+          <p class="text-center text-gray-600">Card Network</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Scroll animation for cards
+    const cards = document.querySelectorAll("#boxGrid > div");
+    window.addEventListener("scroll", () => {
+      cards.forEach(card => {
+        const pos = card.getBoundingClientRect().top;
+        const winHeight = window.innerHeight;
+        if (pos < winHeight - 100) {
+          card.classList.add("animate-fadeUp");
+          card.style.opacity = "1";
+        }
+      });
+    });
+  </script>
+
+  <style>
+    @keyframes fadeUp {
+      from {
+        transform: translateY(40px);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .animate-fadeUp {
+      animation: fadeUp 0.8s ease forwards;
+    }
+  </style>
+
+
+
+  <!-- Business Section -->
+<section class="bg-red-700 text-white py-12" data-aos="fade-up">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+
+    <!-- Heading -->
+    <h2 class="text-3xl md:text-4xl font-bold mb-6" data-aos="fade-up">
+      ডিজিটাল কমার্স ব্যবসার জন্য Tipay
+    </h2>
+
+    <!-- Sub text -->
+    <p class="text-lg md:text-xl mb-10" data-aos="fade-up" data-aos-delay="200">
+      পেমেন্ট প্রক্রিয়াকে সহজ করে আপনার ব্যবসা বাড়ান। হাজার হাজার সন্তুষ্ট ক্লায়েন্টের সঙ্গে যোগ দিন এবং
+      ব্যবহারকারীদের সেরা চেকআউট অভিজ্ঞতা দিন।
+    </p>
+
+    <!-- 2 Columns -->
+    <div class="grid md:grid-cols-2 gap-8 text-left">
+      <!-- Left Box -->
+      <div class="bg-white/10 p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-500"
+        data-aos="fade-right" data-aos-delay="400">
+        <h3 class="font-semibold mb-3 text-lg">পেমেন্ট অপশনসমূহ</h3>
+        <ul class="list-disc list-inside space-y-1">
+          <li>সমস্ত ডেবিট, ক্রেডিট এবং প্রিপেইড কার্ড</li>
+          <li>১০টি মোবাইল ব্যাংকিং ব্র্যান্ড</li>
+          <li>১০টি ইন্টারনেট ব্যাংকিং ব্র্যান্ড</li>
+          <li>৪টি ই-ওয়ালেট</li>
+          <li>৩০+ ইএমআই প্রদানকারী ব্যাংক</li>
+        </ul>
+      </div>
+
+      <!-- Right Box -->
+      <div class="bg-white/10 p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-500"
+        data-aos="fade-left" data-aos-delay="600">
+        <h3 class="font-semibold mb-3 text-lg">কমপ্লায়েন্স ও সার্টিফিকেট</h3>
+        <ul class="list-disc list-inside space-y-1">
+          <li>PCI DSS LEVEL 1</li>
+          <li>3D সিকিউরিটি সিস্টেম ISO 27001</li>
+          <li>DIGICERT EV SSL প্রোটোকল</li>
+          <li>ফ্রড কন্ট্রোল টিম</li>
+          <li>স্বতন্ত্র ডেটা সেন্টার</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom text -->
+    <p class="mt-10 text-lg font-semibold" data-aos="zoom-in" data-aos-delay="800">
+      ডিজিটাল ব্যবসা বাড়াতে এখনই সাইন আপ করুন!
+    </p>
+  </div>
+</section>
+
+<!-- AOS CSS + JS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+  });
+</script>
+
+
+  <!-- Tailwind Animation Classes (add to your CSS if not included) -->
+  <style>
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fadeIn {
+      animation: fadeIn 1s forwards;
+    }
+
+    .animate-delay-200 {
+      animation-delay: 0.2s;
+    }
+
+    .animate-delay-400 {
+      animation-delay: 0.4s;
+    }
+
+    .animate-delay-600 {
+      animation-delay: 0.6s;
+    }
+  </style>
+
+
+<section class="bg-white text-gray-800 py-16">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Security & Compliance -->
+    <div class="text-center mb-12" data-aos="fade-up">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">নিরাপত্তা ও কমপ্লায়েন্স</h2>
+      <p class="text-lg md:text-xl mb-4" data-aos="fade-up" data-aos-delay="200">
+        Tipay-এর কাছে আছে PCI-DSS সার্টিফিকেট, 3D সিকিউরিটি সিস্টেম, ISO 27001 কমপ্লায়েন্স এবং অ্যান্টি-ফ্রড সিস্টেম।
+        আমরা ব্যবহার করি ইন্ডাস্ট্রি-স্ট্যান্ডার্ড EV SSL প্রোটোকল। ডেডিকেটেড ফ্রড কন্ট্রোল টিম এবং স্বাধীন ডেটা সেন্টার
+        ব্যবসায়িক ধারাবাহিকতা ও ডেটার নিরাপত্তা নিশ্চিত করে।
+      </p>
+      <div class="flex flex-col md:flex-row justify-center gap-6 mt-6" data-aos="zoom-in" data-aos-delay="400">
+        <span class="font-semibold bg-red-700 text-white px-4 py-2 rounded">PCI DSS & ISO:27001 কমপ্লায়েন্ট</span>
+        <span class="font-semibold bg-red-700 text-white px-4 py-2 rounded">এনক্রিপ্টেড ও সিকিউর কমিউনিকেশন</span>
+        <span class="font-semibold bg-red-700 text-white px-4 py-2 rounded">টোকেনাইজেশন দ্বারা ডেটা চুরি প্রতিরোধ</span>
+      </div>
+    </div>
+
+    <!-- The Process -->
+    <div data-aos="fade-up" data-aos-delay="600">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">পেমেন্ট সেটআপ প্রক্রিয়া</h2>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- Step 1 -->
+        <div class="p-6 border rounded-xl shadow-lg hover:scale-105 transition-transform duration-500 bg-red-50"
+          data-aos="fade-right" data-aos-delay="800">
+          <h3 class="text-xl font-semibold mb-3">০১. সাইন আপ</h3>
+          <p>Tipay-এ সাইন আপ করুন, অনলাইন স্টোর খুলুন এবং আন্তর্জাতিক বিক্রেতা হোন। আপনার গ্রাহকরা উপভোগ করবে নিরাপদ ও
+            সহজ অনলাইন পেমেন্ট।</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="p-6 border rounded-xl shadow-lg hover:scale-105 transition-transform duration-500 bg-red-50"
+          data-aos="fade-left" data-aos-delay="1000">
+          <h3 class="text-xl font-semibold mb-3">০২. ভেরিফিকেশন</h3>
+          <p>আপনার ব্যবসা যাচাই করা হবে দ্রুত ও নিরাপদভাবে। Tipay নিশ্চিত করে, প্রতিটি ট্রানজেকশন সঠিকভাবে পরিচালিত
+            হচ্ছে।</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="p-6 border rounded-xl shadow-lg hover:scale-105 transition-transform duration-500 bg-red-50"
+          data-aos="fade-right" data-aos-delay="1200">
+          <h3 class="text-xl font-semibold mb-3">০৩. ইন্টিগ্রেশন</h3>
+          <p>Tipay-এর সরল ইন্টিগ্রেশন সিস্টেম ব্যবহার করে আপনার ওয়েবসাইট বা অ্যাপে পেমেন্ট গেটওয়ে সংযুক্ত করুন।</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="p-6 border rounded-xl shadow-lg hover:scale-105 transition-transform duration-500 bg-red-50"
+          data-aos="fade-left" data-aos-delay="1400">
+          <h3 class="text-xl font-semibold mb-3">০৪. লাইভ হওয়া</h3>
+          <p>আপনার স্টোর লাইভ করুন এবং গ্রাহকদের জন্য নিরাপদ ও দ্রুত পেমেন্ট অভিজ্ঞতা নিশ্চিত করুন। Tipay সর্বদা পাশে
+            আছে।</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AOS CSS + JS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+  });
+</script>
+
+  <!-- Tailwind Animation Classes -->
+  <style>
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fadeIn {
+      animation: fadeIn 1s forwards;
+    }
+
+    .animate-delay-200 {
+      animation-delay: 0.2s;
+    }
+  </style>
+
+
+  <footer class="bg-gradient-to-r from-red-400 to-red-700 text-white py-12 animate-fadeIn">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8">
+
+      <!-- Logo / Brand -->
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold"><img src="images/logo.svg" class="bg-white h-10 rounded" alt=""></h2>
+        <p class="text-gray-200 text-sm">
+          নিরাপদ, দ্রুত এবং সহজ অনলাইন পেমেন্ট গেটওয়ে। আপনার ব্যবসা বাড়াতে Tipay সর্বদা পাশে আছে।
+        </p>
+      </div>
+
+      <!-- Services -->
+      <div class="space-y-2">
+        <h3 class="font-semibold text-lg mb-2">সার্ভিসেস</h3>
+        <ul class="space-y-1 text-gray-200 text-sm">
+          <li><a href="#" class="hover:text-white transition-colors">পেমেন্ট গেটওয়ে</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ইন্টিগ্রেশন</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ডকুমেন্টেশন</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">সাপোর্ট</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div class="space-y-2">
+        <h3 class="font-semibold text-lg mb-2">কোম্পানি</h3>
+        <ul class="space-y-1 text-gray-200 text-sm">
+          <li><a href="#" class="hover:text-white transition-colors">আমাদের সম্পর্কে</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ক্যারিয়ার</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ব্লগ</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">যোগাযোগ</a></li>
+        </ul>
+      </div>
+
+
+      <!-- Contact -->
+      <div class="space-y-2">
+        <h3 class="font-semibold text-lg mb-2">যোগাযোগ</h3>
+        <p class="text-gray-200 text-sm">info@tipay.com</p>
+        <p class="text-gray-200 text-sm">+880 1234 567890</p>
+        <div class="flex space-x-4 mt-2">
+          <a href="#" class="hover:text-gray-300 transition-colors">Facebook</a>
+          <a href="#" class="hover:text-gray-300 transition-colors">Twitter</a>
+          <a href="#" class="hover:text-gray-300 transition-colors">LinkedIn</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="border-t border-red-300 mt-8 pt-6 text-center text-gray-200 text-sm animate-fadeIn animate-delay-200">
+      &copy; ২০২৫ Tipay. সমস্ত অধিকার সংরক্ষিত।
+    </div>
+  </footer>
+
+
+
+  <!-- Tailwind Animation Classes -->
+  <style>
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fadeIn {
+      animation: fadeIn 1s forwards;
+    }
+
+    .animate-delay-200 {
+      animation-delay: 0.2s;
+    }
+  </style>
+
+  <script>
+    // Back to Top Button
+    // Back to Top Button Logic
+    const backToTopBtn = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {  // স্ক্রল 300px হলে বাটন দেখাবে
+        backToTopBtn.classList.remove("hidden");
+      } else {
+        backToTopBtn.classList.add("hidden");
+      }
+    });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+
+  <style>
+    /* Floating animation */
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+  </style>
+
+</body>
+
+</html>

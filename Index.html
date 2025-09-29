@@ -10,12 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
     rel="stylesheet">
 
-  <script>
-    // Navbar toggle
-    function toggleMenu() {
-      document.getElementById("mobileMenu").classList.toggle("hidden");
-    }
-  </script>
+
   <style>
     /* Animation */
     @keyframes fadeInUp {
@@ -39,49 +34,69 @@
 <body class="bg-gray-50" style="font-family: 'Hind Siliguri', sans-serif;">
 
   <!-- Hero Section -->
-  <section class="relative bg-gradient-to-r from-red-500 to-red-200 text-white min-h-screen flex items-center">
+  <section class="relative bg-gradient-to-r from-red-700 to-red-400 text-white min-h-screen flex items-center">
 
-    <!-- Navbar (overlay, container width only) -->
-    <header class="absolute top-0 left-0 right-0 z-50">
-      <div class="max-w-7xl mx-auto bg-white shadow rounded-b-lg px-4 py-3 flex justify-between items-center">
-        <!-- Logo -->
-        <a href="#" class="flex items-center space-x-2">
-          <img src="images/logo.svg" alt="Logo" class="h-10">
-        </a>
+ <!-- Navbar (overlay, container width only) -->
+<header class="absolute top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto bg-white shadow rounded-b-lg px-4 py-3 flex justify-between items-center">
+    <!-- Logo -->
+    <a href="#" class="flex items-center space-x-2">
+      <img src="images/logo.svg" alt="Logo" class="h-10">
+    </a>
 
-        <!-- Desktop Links -->
-        <nav class="hidden md:flex space-x-6 font-medium text-gray-700">
-          <a href="#" class="hover:text-red-500">কাস্টমার</a>
-          <a href="#" class="hover:text-red-500">বিজনেস</a>
-          <a href="#" class="hover:text-red-500">আমাদের পরিচিতি</a>
-          <a href="#" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
-        </nav>
+    <!-- Desktop Links -->
+    <nav class="hidden md:flex space-x-6 font-medium text-gray-700">
+      <a href="#" class="hover:text-red-500">কাস্টমার</a>
+      <a href="#" class="hover:text-red-500">বিজনেস</a>
+      <a href="#" class="hover:text-red-500">আমাদের পরিচিতি</a>
+      <a href="#" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
+    </nav>
 
-        <!-- Mobile Menu Button -->
-        <button onclick="toggleMenu()" class="md:hidden text-gray-700 focus:outline-none">
-          ☰
-        </button>
+    <!-- Mobile Menu Button -->
+    <button id="menuButton" onclick="toggleMenu()" class="md:hidden text-gray-700 focus:outline-none text-2xl">
+      ☰
+    </button>
 
-        <!-- Button (desktop only) -->
-        <a href="#"
-          class="hidden md:inline-block bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition">
-          খবরত অ্যাপ
-        </a>
-      </div>
+    <!-- Button (desktop only) -->
+    <a href="#"
+      class="hidden md:inline-block bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition">
+      লগইন
+    </a>
+  </div>
 
-      <!-- Mobile Menu -->
-      <div id="mobileMenu" class="md:hidden hidden bg-white shadow px-4 py-3">
-        <nav class="flex flex-col space-y-3 font-medium text-gray-700">
-          <a href="#" class="hover:text-red-500">কাস্টমার</a>
-          <a href="#" class="hover:text-red-500">বিজনেস</a>
-          <a href="#" class="hover:text-red-500">আমাদের পরিচিতি</a>
-          <a href="#" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
-          <a href="#" class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition text-center">
-            খবরত অ্যাপ
-          </a>
-        </nav>
-      </div>
-    </header>
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="md:hidden fixed top-16 left-0 h-[calc(100%-4rem)] w-0 bg-white shadow overflow-hidden transition-all duration-300 z-40">
+    <nav class="flex flex-col space-y-3 font-medium text-gray-700 mt-4 px-4">
+      <a href="#" class="hover:text-red-500">কাস্টমার</a>
+      <a href="#" class="hover:text-red-500">বিজনেস</a>
+      <a href="#" class="hover:text-red-500">আমাদের পরিচিতি</a>
+      <a href="#" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
+      <a href="#"
+        class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition text-center">
+        লগইন
+      </a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  function toggleMenu() {
+    const mobileMenu = document.getElementById("mobileMenu");
+    const menuButton = document.getElementById("menuButton");
+
+    if (mobileMenu.style.width === "83%") {
+      mobileMenu.style.width = "0";
+      menuButton.textContent = "☰";
+    } else {
+      mobileMenu.style.width = "83%";
+      menuButton.textContent = "✖";
+    }
+  }
+</script>
+
+
+
+
 
     <!-- Banner Content -->
     <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center pt-32">
@@ -421,7 +436,6 @@
 </script>
 
 
-  <!-- Tailwind Animation Classes (add to your CSS if not included) -->
   <style>
     @keyframes fadeIn {
       0% {

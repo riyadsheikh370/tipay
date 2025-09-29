@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tipay</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+ <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fadeIn { animation: fadeIn 1s ease forwards; }
+    .animate-fadeIn.delay-200 { animation-delay: 0.2s; }
+  </style>
+</head>
+
+<body class="bg-gray-50" style="font-family: 'Hind Siliguri', sans-serif;">
+
+  <!-- Hero Section -->
+
+ <!-- Navbar (overlay, container width only) -->
+<header>
+  <div class="max-w-7xl mx-auto bg-white shadow px-4 py-3 flex justify-between items-center rounded-b-none lg:rounded-b-lg">
+    <!-- Logo -->
+    <a href="Index.html" class="flex items-center space-x-2">
+      <img src="images/logo.svg" alt="Logo" class="h-10">
+    </a>
+
+    <!-- Desktop Links -->
+    <nav class="hidden md:flex space-x-6 font-medium text-gray-700">
+      <a href="Client.html" class="hover:text-red-500">কাস্টমার</a>
+      <a href="Business.html" class="hover:text-red-500">বিজনেস</a>
+      <a href="About.html" class="hover:text-red-500">আমাদের পরিচিতি</a>
+      <a href="Contact.html" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button id="menuButton" onclick="toggleMenu()" class="md:hidden text-gray-700 focus:outline-none text-2xl">
+      ☰
+    </button>
+
+    <!-- Button (desktop only) -->
+    <a href="#"
+      class="hidden md:inline-block bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition">
+      লগইন
+    </a>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="md:hidden fixed top-16 left-0 h-[calc(100%-4rem)] w-0 bg-white shadow overflow-hidden transition-all duration-300 z-40">
+    <nav class="flex flex-col space-y-3 font-medium text-gray-700 mt-4 px-4">
+      <a href="Client.html" class="hover:text-red-500">কাস্টমার</a>
+      <a href="Business.html" class="hover:text-red-500">বিজনেস</a>
+      <a href="About.html" class="hover:text-red-500">আমাদের পরিচিতি</a>
+      <a href="Contact.html" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
+      <a href="#"
+        class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition text-center">
+        লগইন
+      </a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  function toggleMenu() {
+    const mobileMenu = document.getElementById("mobileMenu");
+    const menuButton = document.getElementById("menuButton");
+
+    if (mobileMenu.style.width === "100%") {
+      mobileMenu.style.width = "0";
+      menuButton.textContent = "☰";
+    } else {
+      mobileMenu.style.width = "100%";
+      menuButton.textContent = "✖";
+    }
+  }
+</script>
+
+
+ <!-- Why Choose Tipay -->
+  <section class="max-w-6xl mx-auto py-12 md:py-16 px-4">
+    <h2 class="text-2xl md:text-3xl font-semibold text-red-800 mb-8 text-center animate-fadeIn">কেন Tipay বেছে নেবেন</h2>
+    <p class="text-red-700 text-base md:text-lg text-center animate-fadeIn delay-200 mb-12">
+      Tipay এর মাধ্যমে সহজেই আপনার অর্থ পরিচালনা করুন। টাকা পাঠান, গ্রহণ করুন এবং একাধিক মুদ্রায় তাৎক্ষণিকভাবে বিনিময় করুন — সবই কম খরচ এবং ভালো রেটের সাথে।
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:scale-105 transition-transform duration-500 text-center">
+        <h3 class="text-xl font-bold text-red-800 mb-2">নিরাপদ লেনদেন</h3>
+        <p class="text-red-700 text-sm md:text-base">গ্লোবাল লেনদেন দ্রুত এবং নিরাপদভাবে উপভোগ করুন।</p>
+      </div>
+      <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:scale-105 transition-transform duration-500 text-center">
+        <h3 class="text-xl font-bold text-red-800 mb-2">গ্লোবাল ওয়ালেট অ্যাক্সেস</h3>
+        <p class="text-red-700 text-sm md:text-base">যেকোনো সময়, যেকোনো স্থান থেকে আপনার তহবিলে প্রবেশ করুন, মাল্টি-কারেন্সি সাপোর্ট সহ।</p>
+      </div>
+      <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg hover:scale-105 transition-transform duration-500 text-center">
+        <h3 class="text-xl font-bold text-red-800 mb-2">সহজ নিয়ন্ত্রণ</h3>
+        <p class="text-red-700 text-sm md:text-base">Tipay আপনাকে বিশ্বব্যাপী দ্রুত ও নিরাপদভাবে অর্থ পাঠানো, সংরক্ষণ এবং খরচ করার ক্ষমতা দেয়।</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Back to Top Button -->
+  <button id="backToTop"
+    class="fixed bottom-8 right-8 bg-red-600 text-white p-3 rounded-full shadow-lg hover:bg-red-700 transition hidden z-50">
+    ↑
+  </button>
+  
+
+  <footer class="bg-gradient-to-r from-red-600 to-red-700 text-white py-12 animate-fadeIn">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8">
+
+      <!-- Logo / Brand -->
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold"><img src="images/logo.svg" class="bg-white h-10 rounded" alt=""></h2>
+        <p class="text-gray-200 text-sm">
+          নিরাপদ, দ্রুত এবং সহজ অনলাইন পেমেন্ট গেটওয়ে। আপনার ব্যবসা বাড়াতে Tipay সর্বদা পাশে আছে।
+        </p>
+      </div>
+
+      <!-- Services -->
+      <div class="space-y-2">
+        <h3 class="font-semibold text-lg mb-2">সার্ভিসেস</h3>
+        <ul class="space-y-1 text-gray-200 text-sm">
+          <li><a href="#" class="hover:text-white transition-colors">পেমেন্ট গেটওয়ে</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ইন্টিগ্রেশন</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ডকুমেন্টেশন</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">সাপোর্ট</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div class="space-y-2">
+        <h3 class="font-semibold text-lg mb-2">কোম্পানি</h3>
+        <ul class="space-y-1 text-gray-200 text-sm">
+          <li><a href="#" class="hover:text-white transition-colors">আমাদের সম্পর্কে</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ক্যারিয়ার</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ব্লগ</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">যোগাযোগ</a></li>
+        </ul>
+      </div>
+
+
+      <!-- Contact -->
+      <div class="space-y-2">
+        <h3 class="font-semibold text-lg mb-2">যোগাযোগ</h3>
+        <p class="text-gray-200 text-sm">info@tipay.com</p>
+        <p class="text-gray-200 text-sm">+880 1234 567890</p>
+        <div class="flex space-x-4 mt-2">
+          <a href="#" class="hover:text-gray-300 transition-colors">Facebook</a>
+          <a href="#" class="hover:text-gray-300 transition-colors">Twitter</a>
+          <a href="#" class="hover:text-gray-300 transition-colors">LinkedIn</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="border-t border-red-300 mt-8 pt-6 text-center text-gray-200 text-sm animate-fadeIn animate-delay-200">
+      &copy; ২০২৫ Tipay. সমস্ত অধিকার সংরক্ষিত।
+    </div>
+  </footer>
+
+  <script>
+    // Back to Top Button
+    // Back to Top Button Logic
+    const backToTopBtn = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {  // স্ক্রল 300px হলে বাটন দেখাবে
+        backToTopBtn.classList.remove("hidden");
+      } else {
+        backToTopBtn.classList.add("hidden");
+      }
+    });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tipay</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fadeInUp { animation: fadeInUp 1s ease forwards; }
+    .animate-fadeInUp.delay-200 { animation-delay: 0.2s; }
+    .animate-fadeInUp.delay-400 { animation-delay: 0.4s; }
+    .animate-fadeInUp.delay-600 { animation-delay: 0.6s; }
+  </style>
+</head>
+
+<body class="bg-gray-50" style="font-family: 'Hind Siliguri', sans-serif;">
+
+  <!-- Hero Section -->
+
+ <!-- Navbar (overlay, container width only) -->
+<header>
+  <div class="max-w-7xl mx-auto bg-white shadow px-4 py-3 flex justify-between items-center rounded-b-none lg:rounded-b-lg">
+    <!-- Logo -->
+    <a href="Index.html" class="flex items-center space-x-2">
+      <img src="images/logo.svg" alt="Logo" class="h-10">
+    </a>
+
+    <!-- Desktop Links -->
+    <nav class="hidden md:flex space-x-6 font-medium text-gray-700">
+      <a href="Client.html" class="hover:text-red-500">কাস্টমার</a>
+      <a href="Business.html" class="hover:text-red-500">বিজনেস</a>
+      <a href="About.html" class="hover:text-red-500">আমাদের পরিচিতি</a>
+      <a href="Contact.html" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button id="menuButton" onclick="toggleMenu()" class="md:hidden text-gray-700 focus:outline-none text-2xl">
+      ☰
+    </button>
+
+    <!-- Button (desktop only) -->
+    <a href="#"
+      class="hidden md:inline-block bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition">
+      লগইন
+    </a>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="md:hidden fixed top-16 left-0 h-[calc(100%-4rem)] w-0 bg-white shadow overflow-hidden transition-all duration-300 z-40">
+    <nav class="flex flex-col space-y-3 font-medium text-gray-700 mt-4 px-4">
+      <a href="Client.html" class="hover:text-red-500">কাস্টমার</a>
+      <a href="Business.html" class="hover:text-red-500">বিজনেস</a>
+      <a href="About.html" class="hover:text-red-500">আমাদের পরিচিতি</a>
+      <a href="Contact.html" class="hover:text-red-500">হেল্প ও যোগাযোগ</a>
+      <a href="#"
+        class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition text-center">
+        লগইন
+      </a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  function toggleMenu() {
+    const mobileMenu = document.getElementById("mobileMenu");
+    const menuButton = document.getElementById("menuButton");
+
+    if (mobileMenu.style.width === "100%") {
+      mobileMenu.style.width = "0";
+      menuButton.textContent = "☰";
+    } else {
+      mobileMenu.style.width = "100%";
+      menuButton.textContent = "✖";
+    }
+  }
+</script>
+
+  <header class="text-red-700 py-16 text-center px-4 shadow-sm">
+    <h1 class="text-3xl md:text-5xl font-bold animate-fadeInUp">আমাদের ক্লায়েন্টরা</h1>
+    <p class="mt-4 text-base md:text-lg animate-fadeInUp delay-200">
+      Tipay এর সাথে কাজ করা কিছু নির্বাচিত ক্লায়েন্ট
+    </p>
+  </header>
+
+  <!-- Clients Table Section -->
+  <section class="max-w-6xl mx-auto py-16 px-4">
+    <div class="overflow-x-auto animate-fadeInUp delay-400">
+      <table class="min-w-full bg-white rounded-xl shadow-md">
+        <thead class="bg-red-700 text-white">
+          <tr>
+            <th class="py-3 px-6 text-left">Client Name</th>
+            <th class="py-3 px-6 text-left">Industry</th>
+            <th class="py-3 px-6 text-left">Country</th>
+            <th class="py-3 px-6 text-left">Testimonial</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-800">
+          <tr class="border-b hover:bg-gray-100 transition-colors duration-300">
+            <td class="py-4 px-6">Client One</td>
+            <td class="py-4 px-6">E-commerce</td>
+            <td class="py-4 px-6">Bangladesh</td>
+            <td class="py-4 px-6">Tipay ব্যবহার করে লেনদেন দ্রুত ও নিরাপদ হয়েছে।</td>
+          </tr>
+          <tr class="border-b hover:bg-gray-100 transition-colors duration-300">
+            <td class="py-4 px-6">Client Two</td>
+            <td class="py-4 px-6">Retail</td>
+            <td class="py-4 px-6">Bangladesh</td>
+            <td class="py-4 px-6">Tipay দিয়ে আমাদের অনলাইন পেমেন্ট seamless হয়েছে।</td>
+          </tr>
+          <tr class="border-b hover:bg-gray-100 transition-colors duration-300">
+            <td class="py-4 px-6">Client Three</td>
+            <td class="py-4 px-6">Education</td>
+            <td class="py-4 px-6">Bangladesh</td>
+            <td class="py-4 px-6">Tipay আমাদের শিক্ষার্থীদের ফি collection সহজ করেছে।</td>
+          </tr>
+          <tr class="border-b hover:bg-gray-100 transition-colors duration-300">
+            <td class="py-4 px-6">Client Four</td>
+            <td class="py-4 px-6">Travel</td>
+            <td class="py-4 px-6">Bangladesh</td>
+            <td class="py-4 px-6">Tipay ব্যবহার করে বুকিং পেমেন্ট smooth হয়েছে।</td>
+          </tr>
+          <tr class="hover:bg-gray-100 transition-colors duration-300">
+            <td class="py-4 px-6">Client Five</td>
+            <td class="py-4 px-6">Healthcare</td>
+            <td class="py-4 px-6">Bangladesh</td>
+            <td class="py-4 px-6">Tipay দিয়ে আমাদের স্বাস্থ্য সেবা পেমেন্ট সহজ হয়েছে।</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+  <!-- Back to Top Button -->
+  <button id="backToTop"
+    class="fixed bottom-8 right-8 bg-red-600 text-white p-3 rounded-full shadow-lg hover:bg-red-700 transition hidden z-50">
+    ↑
+  </button>
+  
+
+  <footer class="bg-gradient-to-r from-red-600 to-red-700 text-white py-12 animate-fadeIn">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8">
+
+      <!-- Logo / Brand -->
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold"><img src="images/logo.svg" class="bg-white h-10 rounded" alt=""></h2>
+        <p class="text-gray-200 text-sm">
+          নিরাপদ, দ্রুত এবং সহজ অনলাইন পেমেন্ট গেটওয়ে। আপনার ব্যবসা বাড়াতে Tipay সর্বদা পাশে আছে।
+        </p>
+      </div>
+
+      <!-- Services -->
+      <div class="space-y-2">
+        <h3 class="font-semibold text-lg mb-2">সার্ভিসেস</h3>
+        <ul class="space-y-1 text-gray-200 text-sm">
+          <li><a href="#" class="hover:text-white transition-colors">পেমেন্ট গেটওয়ে</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ইন্টিগ্রেশন</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ডকুমেন্টেশন</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">সাপোর্ট</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div class="space-y-2">
+        <h3 class="font-semibold text-lg mb-2">কোম্পানি</h3>
+        <ul class="space-y-1 text-gray-200 text-sm">
+          <li><a href="#" class="hover:text-white transition-colors">আমাদের সম্পর্কে</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ক্যারিয়ার</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">ব্লগ</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">যোগাযোগ</a></li>
+        </ul>
+      </div>
+
+
+      <!-- Contact -->
+      <div class="space-y-2">
+        <h3 class="font-semibold text-lg mb-2">যোগাযোগ</h3>
+        <p class="text-gray-200 text-sm">info@tipay.com</p>
+        <p class="text-gray-200 text-sm">+880 1234 567890</p>
+        <div class="flex space-x-4 mt-2">
+          <a href="#" class="hover:text-gray-300 transition-colors">Facebook</a>
+          <a href="#" class="hover:text-gray-300 transition-colors">Twitter</a>
+          <a href="#" class="hover:text-gray-300 transition-colors">LinkedIn</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="border-t border-red-300 mt-8 pt-6 text-center text-gray-200 text-sm animate-fadeIn animate-delay-200">
+      &copy; ২০২৫ Tipay. সমস্ত অধিকার সংরক্ষিত।
+    </div>
+  </footer>
+
+  <script>
+    // Back to Top Button
+    // Back to Top Button Logic
+    const backToTopBtn = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {  // স্ক্রল 300px হলে বাটন দেখাবে
+        backToTopBtn.classList.remove("hidden");
+      } else {
+        backToTopBtn.classList.add("hidden");
+      }
+    });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+
+</body>
+
+</html>
